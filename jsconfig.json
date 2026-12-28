@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "nodenext",
+    "strict": false,
+    "checkJs": true,
+    "paths": {
+      "@/*": ["./public/*"]
+    }
+  },
+  "include": ["server.js", "public/js/**/*.js"],
+  "exclude": ["node_modules"]
+}   

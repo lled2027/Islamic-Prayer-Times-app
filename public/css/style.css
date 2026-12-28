@@ -1,0 +1,75 @@
+:root {
+  --bg: #0a0e1a;
+  --card: #131a2e;
+  --accent: #c9a84c;
+  --text: #e8e4d9;
+  --muted: #7a8599;
+  --highlight: #1a2440;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Header */
+header { text-align: center; margin-bottom: 1.5rem; }
+.location { font-size: 0.9rem; color: var(--muted); }
+.hijri-date { font-size: 1.4rem; font-weight: 600; color: var(--accent); margin: 0.3rem 0; }
+.gregorian-date { font-size: 0.85rem; color: var(--muted); }
+
+/* Countdown */
+.countdown-section { text-align: center; margin-bottom: 1.5rem; }
+.countdown-section h2 { font-size: 1rem; color: var(--muted); margin-bottom: 0.3rem; }
+.countdown {
+  font-size: 3rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+/* Prayer Grid */
+.prayers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+.prayer-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  transition: background 0.2s;
+}
+.prayer-card.active {
+  background: var(--highlight);
+  border: 1px solid var(--accent);
+}
+.prayer-card .icon { font-size: 1.5rem; display: block; margin-bottom: 0.3rem; }
+.prayer-card .name { font-size: 0.85rem; color: var(--muted); display: block; }
+.prayer-card .time { font-size: 1.3rem; font-weight: 600; }
+
+/* Calendar */
+.calendar-section { background: var(--card); border-radius: 12px; padding: 1rem; }
+.cal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+.cal-header h3 { font-size: 1rem; }
+.cal-header button {
+  background: none; border: none; color: var(--accent);
+  font-size: 1.5rem; cursor: pointer; padding: 0 0.5rem;
+}
+.cal-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.cal-table th { color: var(--muted); padding: 0.4rem; }
+.cal-table td { text-align: center; padding: 0.5rem 0.3rem; }
+.cal-table td.today { background: var(--highlight); border-radius: 8px; font-weight: 700; color: var(--accent); }
+.cal-table td .fajr { display: block; font-size: 0.65rem; color: var(--muted); }   
