@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-Express-339933?logo=node.js" alt="Node.js">
-  <img src="https://img.shields.io/badge/Frontend-Vanilla_JS-F7DF1E?logo=javascript" alt="Vanilla JS">
-  <img src="https://img.shields.io/badge/API-AlAdhan-2C3E50?logo=api" alt="AlAdhan API">
-  <img src="https://img.shields.io/badge/Platform-Fedora-294172?logo=fedora" alt="Fedora">
-  <img src="https://img.shields.io/badge/License-MIT-blue" alt="License">
+  <img src="https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Frontend-Vanilla_JS-F7DF1E?logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/Desktop-Tauri_v2-FC521F?logo=tauri&logoColor=white">
+  <img src="https://img.shields.io/badge/Platform-Fedora-294172?logo=fedora&logoColor=white">
+  <img src="https://img.shields.io/badge/License-MIT-blue">   
 </p>
 
 <br>
